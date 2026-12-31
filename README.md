@@ -1,20 +1,67 @@
-<h1 align="center">Hi 👋, I'm Syahid Abdurrahman</h1>
-<h3 align="center">A passionate frontend developer from Indonesia</h3>
+<div align="center">
 
-- 🔭 I’m currently working on [SafeBite](https://ais-pre-kqyl3hc3xkzepdw7wk6vod-581280217054.asia-east1.run.app)
+# Syahid Abdurrahman
 
-- 🌱 I’m currently learning **Vibe Coding, Cyber Security, dan KMHE**
+**Informatics Engineering Student · Software Developer in Training**
 
-- 👨‍💻 All of my projects are available at [file:///C:/Users/TUF%20Gaming%20A15/Downloads/Portfolio_Syahid147_Tugas1_PemrogramanWeb/portfolio_editorial/index.html](file:///C:/Users/TUF%20Gaming%20A15/Downloads/Portfolio_Syahid147_Tugas1_PemrogramanWeb/portfolio_editorial/index.html)
+Building practical solutions with web, mobile, and embedded technologies.
 
-- 📫 How to reach me **syahidrahman.g@gmail.com**
+[![GitHub](https://img.shields.io/badge/GitHub-Explore%20my%20work-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SyahidSTWakew?tab=repositories)
+[![Email](https://img.shields.io/badge/Email-Get%20in%20touch-0F172A?style=for-the-badge&logo=gmail&logoColor=white)](mailto:syahidrahman.g@gmail.com)
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/syahid abdurrahman" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="syahid abdurrahman" height="30" width="40" /></a>
-<a href="https://kaggle.com/syahid abdurrahman" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="syahid abdurrahman" height="30" width="40" /></a>
-<a href="https://instagram.com/saaid08_" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="saaid08_" height="30" width="40" /></a>
-</p>
+</div>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://canvasjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/Hardik0307/Hardik0307/master/assets/canvasjs-charts.svg" alt="canvasjs" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://www.framer.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/framer/framer-icon.svg" alt="framer" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://hadoop.apache.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/apache_hadoop/apache_hadoop-icon.svg" alt="hadoop" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://kafka.apache.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/apache_kafka/apache_kafka-icon.svg" alt="kafka" width="40" height="40"/> </a> <a href="https://kotlinlang.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kotlinlang/kotlinlang-icon.svg" alt="kotlin" width="40" height="40"/> </a> <a href="https://laravel.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/laravel/laravel-plain-wordmark.svg" alt="laravel" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.nginx.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="nginx" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://www.rabbitmq.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/rabbitmq/rabbitmq-icon.svg" alt="rabbitMQ" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> <a href="https://unity.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" alt="unity" width="40" height="40"/> </a> </p>
+---
+
+## About me
+
+I'm an Informatics Engineering student from Indonesia. I enjoy turning ideas into usable software, combining clean interfaces with practical back-end systems. My interests also include mobile development, embedded systems, and cybersecurity.
+
+- Currently building and improving academic and personal projects, including FlipPlay and SafeBite.
+- Exploring REST APIs, authentication, mobile applications, and ESP32-based IoT systems.
+- Interested in vehicle electronics and telemetry through KMHE (Kontes Mobil Hemat Energi).
+
+## Selected projects
+
+| Project | Overview | Stack |
+| :--- | :--- | :--- |
+| [**FlipPlay**](https://github.com/SyahidSTWakew/Flipplay) | Digital media platform with user and creator roles, authentication, and content management. | Laravel · MySQL · JavaScript |
+| [**Study Target & Progress Tracker**](https://github.com/SyahidSTWakew/UAP-Sistem-Catatan-Target-Progress-Belajar_147_126) | Desktop application for managing study targets, deadlines, and progress. | Java Swing · CSV |
+| [**FlipPlay API**](https://github.com/SyahidSTWakew/flipplay-api) | Earlier REST API prototype for managing media and user collections. | Laravel · MySQL · REST |
+
+[Browse all repositories →](https://github.com/SyahidSTWakew?tab=repositories)
+
+## Tools & technologies
+
+Technologies I use in projects and coursework:
+
+**Web & backend**
+
+![HTML](https://img.shields.io/badge/HTML5-0F172A?style=flat-square&logo=html5) ![CSS](https://img.shields.io/badge/CSS3-0F172A?style=flat-square&logo=css&logoColor=38BDF8) ![JavaScript](https://img.shields.io/badge/JavaScript-0F172A?style=flat-square&logo=javascript) ![PHP](https://img.shields.io/badge/PHP-0F172A?style=flat-square&logo=php) ![Laravel](https://img.shields.io/badge/Laravel-0F172A?style=flat-square&logo=laravel)
+
+**Mobile, programming & IoT**
+
+![Java](https://img.shields.io/badge/Java-0F172A?style=flat-square&logo=openjdk) ![Python](https://img.shields.io/badge/Python-0F172A?style=flat-square&logo=python) ![C++](https://img.shields.io/badge/C%2B%2B-0F172A?style=flat-square&logo=cplusplus) ![React Native](https://img.shields.io/badge/React%20Native-0F172A?style=flat-square&logo=react) ![ESP32](https://img.shields.io/badge/ESP32-0F172A?style=flat-square&logo=espressif) ![Arduino](https://img.shields.io/badge/Arduino-0F172A?style=flat-square&logo=arduino)
+
+**Data & developer tools**
+
+![MySQL](https://img.shields.io/badge/MySQL-0F172A?style=flat-square&logo=mysql) ![Oracle](https://img.shields.io/badge/Oracle-0F172A?style=flat-square&logo=oracle) ![Git](https://img.shields.io/badge/Git-0F172A?style=flat-square&logo=git) ![Linux](https://img.shields.io/badge/Linux-0F172A?style=flat-square&logo=linux) ![Postman](https://img.shields.io/badge/Postman-0F172A?style=flat-square&logo=postman) ![Figma](https://img.shields.io/badge/Figma-0F172A?style=flat-square&logo=figma)
+
+## Current focus
+
+| Area | What I'm exploring |
+| :--- | :--- |
+| Software engineering | Maintainable applications, REST APIs, and full-stack integration |
+| Mobile development | React Native, Expo, and practical mobile experiences |
+| Embedded systems | ESP32, sensors, control systems, and telemetry |
+| Cybersecurity | Linux, networking, and security fundamentals |
+
+---
+
+<div align="center">
+
+**Learn continuously. Build intentionally.**
+
+[Email](mailto:syahidrahman.g@gmail.com) · [Instagram](https://instagram.com/saaid08_) · [GitHub](https://github.com/SyahidSTWakew)
+
+</div>
