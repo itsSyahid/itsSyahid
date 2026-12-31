@@ -1,54 +1,56 @@
 # Syahid Abdurrahman
 
-I'm an Informatics student at **Universitas Muhammadiyah Malang**, Indonesia. I build web apps and explore vehicle electronics through KMHE, Indonesia’s energy-efficient vehicle competition.
+**Informatics Engineering Student · Universitas Muhammadiyah Malang**
+
+I build practical digital products and explore the intersection of software, embedded systems, and cybersecurity. Based in Indonesia.
 
 [Portfolio](https://syahid-abdurrahman.limbercoast1024.chatgpt.site) · [LinkedIn](https://www.linkedin.com/in/syahid-abdurrahman-156054328/) · [Email](mailto:syahidrahman.g@gmail.com) · [Instagram](https://instagram.com/saaid08_)
 
-## Featured projects
+## Selected work
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<h3>PitLab: The Final Lap</h3>
-<a href="https://itssyahid.github.io/pitlab/"><img width="100%" src="https://itssyahid.github.io/pitlab/preview.jpg" alt="PitLab garage with an electric race car and five live sensor readings"></a>
-<p>Why is the motor overheating? Read simulated telemetry, scan components, and test your repairs across five missions in this 2D game.</p>
-<p><strong><a href="https://itssyahid.github.io/pitlab/">Play the game →</a></strong> &nbsp;·&nbsp; <a href="https://github.com/itsSyahid/pitlab">Source</a></p>
-</td>
-<td width="50%" valign="top">
-<h3>Saku Waktu</h3>
-<a href="https://itssyahid.github.io/saku-waktu/"><img width="100%" src="https://itssyahid.github.io/saku-waktu/preview.jpg" alt="Saku Waktu showing free time and a suggested schedule before departure"></a>
-<p>What fits before you need to leave? Set an arrival time, travel buffer, and priorities. The planner picks a combination of tasks that fits and adjusts as time runs out.</p>
-<p><strong><a href="https://itssyahid.github.io/saku-waktu/">Plan your time →</a></strong> &nbsp;·&nbsp; <a href="https://github.com/itsSyahid/saku-waktu">Source</a></p>
-</td>
-</tr>
-</table>
+### PitLab: The Final Lap
 
-## Everyday tools
+An educational 2D game about electric vehicle diagnostics. Investigate simulated telemetry, inspect components, and test repairs across five missions.
 
-These four apps run in your browser without an account. Click a name to try one.
+[Live demo](https://itssyahid.github.io/pitlab/) · [Source code](https://github.com/itsSyahid/pitlab) · *Game development / Vehicle electronics*
 
-| App | What it does | Code |
-| --- | --- | --- |
-| [Foto Ringkas](https://itssyahid.github.io/foto-ringkas/) | Resize and compress a photo without uploading it. | [Source](https://github.com/itsSyahid/foto-ringkas) |
-| [Bagi Rata](https://itssyahid.github.io/bagi-rata/) | Split a bill including tax and service charges, down to the last rupiah. | [Source](https://github.com/itsSyahid/bagi-rata) |
-| [Saku Harian](https://itssyahid.github.io/saku-harian/) | Log expenses locally and see how much of your monthly budget remains. | [Source](https://github.com/itsSyahid/saku-harian) |
-| [Ruang Fokus](https://itssyahid.github.io/ruang-fokus/) | Alternate between timed focus sessions and breaks. | [Source](https://github.com/itsSyahid/ruang-fokus) |
+### Saku Waktu
 
-## More projects
+A time-planning tool that selects tasks based on available time, travel buffers, and priorities, then adapts as time runs out.
 
-- **[FlipPlay](https://github.com/itsSyahid/Flipplay)** — A media platform with separate workflows for viewers and creators, built with Laravel, MySQL, and JavaScript.
-- **[Study Target & Progress Tracker](https://github.com/itsSyahid/UAP-Sistem-Catatan-Target-Progress-Belajar_147_126)** — A Java Swing desktop app that tracks goals and deadlines using CSV files.
-- **[FlipPlay API](https://github.com/itsSyahid/flipplay-api)** — An early Laravel REST API for media and user collections.
+[Live demo](https://itssyahid.github.io/saku-waktu/) · [Source code](https://github.com/itsSyahid/saku-waktu) · *Productivity / Web development*
 
-[Browse all repositories →](https://github.com/itsSyahid?tab=repositories)
+### FlipPlay
 
-## Beyond the browser
+A full-stack digital media platform with separate workflows for viewers and creators, built with Laravel, MySQL, and JavaScript.
 
-At **LSO Mekatronic**, I’m part of the Electric division. At **LSO Kaliber**, I’m in the Defensive Security & Forensic division. My interests include ESP32 telemetry, mobile development, and cybersecurity. I also work on academic and personal projects such as SafeBite.
+[Source code](https://github.com/itsSyahid/Flipplay) · *Full-stack development*
 
-| Area | Tools I use or study |
-| --- | --- |
-| Web & backend | HTML, CSS, JavaScript, PHP, Laravel, MySQL, Oracle |
-| Mobile & desktop | React Native, Expo, Java, Swing |
-| Embedded systems & scripting | ESP32, Arduino, C++, Python |
-| Development & design | Git, Linux, Postman, Figma |
+## Small tools, everyday problems
+
+Browser-based utilities that work without an account.
+
+| Project | Purpose | Repository |
+| :--- | :--- | :--- |
+| [Foto Ringkas](https://itssyahid.github.io/foto-ringkas/) | Resize and compress images locally | [Source](https://github.com/itsSyahid/foto-ringkas) |
+| [Bagi Rata](https://itssyahid.github.io/bagi-rata/) | Split bills, including tax and service | [Source](https://github.com/itsSyahid/bagi-rata) |
+| [Saku Harian](https://itssyahid.github.io/saku-harian/) | Track expenses and monthly budgets | [Source](https://github.com/itsSyahid/saku-harian) |
+| [Ruang Fokus](https://itssyahid.github.io/ruang-fokus/) | Manage focus sessions and breaks | [Source](https://github.com/itsSyahid/ruang-fokus) |
+
+## Technical toolkit
+
+**Web & backend** — HTML, CSS, JavaScript, PHP, Laravel, MySQL, Oracle  
+**Mobile & desktop** — React Native, Expo, Java, Swing  
+**Embedded & scripting** — ESP32, Arduino, C++, Python  
+**Tools** — Git, Linux, Postman, Figma
+
+## Beyond code
+
+I explore vehicle electronics and telemetry through **KMHE** (Indonesia’s energy-efficient vehicle competition). I am part of the Electric division at **LSO Mekatronic** and the Defensive Security & Forensic division at **LSO Kaliber**. I also explore mobile development and academic projects such as SafeBite.
+
+## Archive
+
+- [Study Target & Progress Tracker](https://github.com/itsSyahid/UAP-Sistem-Catatan-Target-Progress-Belajar_147_126) — Java Swing desktop app for study goals and deadlines.
+- [FlipPlay API](https://github.com/itsSyahid/flipplay-api) — Laravel REST API for media catalogs and user collections.
+
+[View all repositories →](https://github.com/itsSyahid?tab=repositories)
