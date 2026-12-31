@@ -6,7 +6,7 @@
 
 Building practical solutions with web, mobile, and embedded technologies.
 
-[![GitHub](https://img.shields.io/badge/GitHub-Explore%20my%20work-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SyahidSTWakew?tab=repositories)
+[![GitHub](https://img.shields.io/badge/GitHub-Explore%20my%20work-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/itsSyahid?tab=repositories)
 [![Email](https://img.shields.io/badge/Email-Get%20in%20touch-0F172A?style=for-the-badge&logo=gmail&logoColor=white)](mailto:syahidrahman.g@gmail.com)
 
 </div>
@@ -25,11 +25,11 @@ I'm an Informatics Engineering student from Indonesia. I enjoy turning ideas int
 
 | Project | Overview | Stack |
 | :--- | :--- | :--- |
-| [**FlipPlay**](https://github.com/SyahidSTWakew/Flipplay) | Digital media platform with user and creator roles, authentication, and content management. | Laravel · MySQL · JavaScript |
-| [**Study Target & Progress Tracker**](https://github.com/SyahidSTWakew/UAP-Sistem-Catatan-Target-Progress-Belajar_147_126) | Desktop application for managing study targets, deadlines, and progress. | Java Swing · CSV |
-| [**FlipPlay API**](https://github.com/SyahidSTWakew/flipplay-api) | Earlier REST API prototype for managing media and user collections. | Laravel · MySQL · REST |
+| [**FlipPlay**](https://github.com/itsSyahid/Flipplay) | Digital media platform with user and creator roles, authentication, and content management. | Laravel · MySQL · JavaScript |
+| [**Study Target & Progress Tracker**](https://github.com/itsSyahid/UAP-Sistem-Catatan-Target-Progress-Belajar_147_126) | Desktop application for managing study targets, deadlines, and progress. | Java Swing · CSV |
+| [**FlipPlay API**](https://github.com/itsSyahid/flipplay-api) | Earlier REST API prototype for managing media and user collections. | Laravel · MySQL · REST |
 
-[Browse all repositories →](https://github.com/SyahidSTWakew?tab=repositories)
+[Browse all repositories →](https://github.com/itsSyahid?tab=repositories)
 
 ## Tools & technologies
 
@@ -62,6 +62,6 @@ Technologies I use in projects and coursework:
 
 **Learn continuously. Build intentionally.**
 
-[Email](mailto:syahidrahman.g@gmail.com) · [Instagram](https://instagram.com/saaid08_) · [GitHub](https://github.com/SyahidSTWakew)
+[Email](mailto:syahidrahman.g@gmail.com) · [Instagram](https://instagram.com/saaid08_) · [GitHub](https://github.com/itsSyahid)
 
 </div>
