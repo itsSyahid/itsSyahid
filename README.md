@@ -1,67 +1,54 @@
-<div align="center">
-
 # Syahid Abdurrahman
 
-**Informatics Engineering Student · Software Developer in Training**
+I'm an Informatics student at **Universitas Muhammadiyah Malang**, Indonesia. I build web apps and explore vehicle electronics through KMHE, Indonesia’s energy-efficient vehicle competition.
 
-Building practical solutions with web, mobile, and embedded technologies.
+[Portfolio](https://syahid-abdurrahman.limbercoast1024.chatgpt.site) · [LinkedIn](https://www.linkedin.com/in/syahid-abdurrahman-156054328/) · [Email](mailto:syahidrahman.g@gmail.com) · [Instagram](https://instagram.com/saaid08_)
 
-[![GitHub](https://img.shields.io/badge/GitHub-Explore%20my%20work-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/itsSyahid?tab=repositories)
-[![Email](https://img.shields.io/badge/Email-Get%20in%20touch-0F172A?style=for-the-badge&logo=gmail&logoColor=white)](mailto:syahidrahman.g@gmail.com)
+## Featured projects
 
-</div>
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3>PitLab: The Final Lap</h3>
+<a href="https://itssyahid.github.io/pitlab/"><img width="100%" src="https://itssyahid.github.io/pitlab/preview.jpg" alt="PitLab garage with an electric race car and five live sensor readings"></a>
+<p>Why is the motor overheating? Read simulated telemetry, scan components, and test your repairs across five missions in this 2D game.</p>
+<p><strong><a href="https://itssyahid.github.io/pitlab/">Play the game →</a></strong> &nbsp;·&nbsp; <a href="https://github.com/itsSyahid/pitlab">Source</a></p>
+</td>
+<td width="50%" valign="top">
+<h3>Saku Waktu</h3>
+<a href="https://itssyahid.github.io/saku-waktu/"><img width="100%" src="https://itssyahid.github.io/saku-waktu/preview.jpg" alt="Saku Waktu showing free time and a suggested schedule before departure"></a>
+<p>What fits before you need to leave? Set an arrival time, travel buffer, and priorities. The planner picks a combination of tasks that fits and adjusts as time runs out.</p>
+<p><strong><a href="https://itssyahid.github.io/saku-waktu/">Plan your time →</a></strong> &nbsp;·&nbsp; <a href="https://github.com/itsSyahid/saku-waktu">Source</a></p>
+</td>
+</tr>
+</table>
 
----
+## Everyday tools
 
-## About me
+These four apps run in your browser without an account. Click a name to try one.
 
-I'm an Informatics Engineering student from Indonesia. I enjoy turning ideas into usable software, combining clean interfaces with practical back-end systems. My interests also include mobile development, embedded systems, and cybersecurity.
+| App | What it does | Code |
+| --- | --- | --- |
+| [Foto Ringkas](https://itssyahid.github.io/foto-ringkas/) | Resize and compress a photo without uploading it. | [Source](https://github.com/itsSyahid/foto-ringkas) |
+| [Bagi Rata](https://itssyahid.github.io/bagi-rata/) | Split a bill including tax and service charges, down to the last rupiah. | [Source](https://github.com/itsSyahid/bagi-rata) |
+| [Saku Harian](https://itssyahid.github.io/saku-harian/) | Log expenses locally and see how much of your monthly budget remains. | [Source](https://github.com/itsSyahid/saku-harian) |
+| [Ruang Fokus](https://itssyahid.github.io/ruang-fokus/) | Alternate between timed focus sessions and breaks. | [Source](https://github.com/itsSyahid/ruang-fokus) |
 
-- Currently building and improving academic and personal projects, including FlipPlay and SafeBite.
-- Exploring REST APIs, authentication, mobile applications, and ESP32-based IoT systems.
-- Interested in vehicle electronics and telemetry through KMHE (Kontes Mobil Hemat Energi).
+## More projects
 
-## Selected projects
-
-| Project | Overview | Stack |
-| :--- | :--- | :--- |
-| [**FlipPlay**](https://github.com/itsSyahid/Flipplay) | Digital media platform with user and creator roles, authentication, and content management. | Laravel · MySQL · JavaScript |
-| [**Study Target & Progress Tracker**](https://github.com/itsSyahid/UAP-Sistem-Catatan-Target-Progress-Belajar_147_126) | Desktop application for managing study targets, deadlines, and progress. | Java Swing · CSV |
-| [**FlipPlay API**](https://github.com/itsSyahid/flipplay-api) | Earlier REST API prototype for managing media and user collections. | Laravel · MySQL · REST |
+- **[FlipPlay](https://github.com/itsSyahid/Flipplay)** — A media platform with separate workflows for viewers and creators, built with Laravel, MySQL, and JavaScript.
+- **[Study Target & Progress Tracker](https://github.com/itsSyahid/UAP-Sistem-Catatan-Target-Progress-Belajar_147_126)** — A Java Swing desktop app that tracks goals and deadlines using CSV files.
+- **[FlipPlay API](https://github.com/itsSyahid/flipplay-api)** — An early Laravel REST API for media and user collections.
 
 [Browse all repositories →](https://github.com/itsSyahid?tab=repositories)
 
-## Tools & technologies
+## Beyond the browser
 
-Technologies I use in projects and coursework:
+At **LSO Mekatronic**, I’m part of the Electric division. At **LSO Kaliber**, I’m in the Defensive Security & Forensic division. My interests include ESP32 telemetry, mobile development, and cybersecurity. I also work on academic and personal projects such as SafeBite.
 
-**Web & backend**
-
-![HTML](https://img.shields.io/badge/HTML5-0F172A?style=flat-square&logo=html5) ![CSS](https://img.shields.io/badge/CSS3-0F172A?style=flat-square&logo=css&logoColor=38BDF8) ![JavaScript](https://img.shields.io/badge/JavaScript-0F172A?style=flat-square&logo=javascript) ![PHP](https://img.shields.io/badge/PHP-0F172A?style=flat-square&logo=php) ![Laravel](https://img.shields.io/badge/Laravel-0F172A?style=flat-square&logo=laravel)
-
-**Mobile, programming & IoT**
-
-![Java](https://img.shields.io/badge/Java-0F172A?style=flat-square&logo=openjdk) ![Python](https://img.shields.io/badge/Python-0F172A?style=flat-square&logo=python) ![C++](https://img.shields.io/badge/C%2B%2B-0F172A?style=flat-square&logo=cplusplus) ![React Native](https://img.shields.io/badge/React%20Native-0F172A?style=flat-square&logo=react) ![ESP32](https://img.shields.io/badge/ESP32-0F172A?style=flat-square&logo=espressif) ![Arduino](https://img.shields.io/badge/Arduino-0F172A?style=flat-square&logo=arduino)
-
-**Data & developer tools**
-
-![MySQL](https://img.shields.io/badge/MySQL-0F172A?style=flat-square&logo=mysql) ![Oracle](https://img.shields.io/badge/Oracle-0F172A?style=flat-square&logo=oracle) ![Git](https://img.shields.io/badge/Git-0F172A?style=flat-square&logo=git) ![Linux](https://img.shields.io/badge/Linux-0F172A?style=flat-square&logo=linux) ![Postman](https://img.shields.io/badge/Postman-0F172A?style=flat-square&logo=postman) ![Figma](https://img.shields.io/badge/Figma-0F172A?style=flat-square&logo=figma)
-
-## Current focus
-
-| Area | What I'm exploring |
-| :--- | :--- |
-| Software engineering | Maintainable applications, REST APIs, and full-stack integration |
-| Mobile development | React Native, Expo, and practical mobile experiences |
-| Embedded systems | ESP32, sensors, control systems, and telemetry |
-| Cybersecurity | Linux, networking, and security fundamentals |
-
----
-
-<div align="center">
-
-**Learn continuously. Build intentionally.**
-
-[Email](mailto:syahidrahman.g@gmail.com) · [Instagram](https://instagram.com/saaid08_) · [GitHub](https://github.com/itsSyahid)
-
-</div>
+| Area | Tools I use or study |
+| --- | --- |
+| Web & backend | HTML, CSS, JavaScript, PHP, Laravel, MySQL, Oracle |
+| Mobile & desktop | React Native, Expo, Java, Swing |
+| Embedded systems & scripting | ESP32, Arduino, C++, Python |
+| Development & design | Git, Linux, Postman, Figma |
