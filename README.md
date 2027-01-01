@@ -54,6 +54,20 @@
 <p><strong><a href="https://itssyahid.github.io/saku-waktu/">Try the app →</a></strong> · <a href="https://github.com/itsSyahid/saku-waktu">Source</a></p>
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<h3>RepoLens</h3>
+<a href="https://github.com/itsSyahid/RepoLens"><img width="100%" src="https://raw.githubusercontent.com/itsSyahid/RepoLens/main/preview.png" alt="RepoLens dashboard showing languages, commit history and documentation indicators"></a>
+<p>Explore a public GitHub repository without cloning it. Browse files, trace commit activity, and see which documentation is missing.</p>
+<p><strong><a href="https://github.com/itsSyahid/RepoLens#readme">View project →</a></strong> · <a href="https://github.com/itsSyahid/RepoLens/tree/main/frontend">Frontend</a> · <a href="https://github.com/itsSyahid/RepoLens/tree/main/backend">API</a></p>
+</td>
+<td width="50%" valign="top">
+<h3>TalentLens</h3>
+<a href="https://github.com/itsSyahid/TalentLens"><img width="100%" src="https://raw.githubusercontent.com/itsSyahid/TalentLens/main/docs/landing1440.png" alt="TalentLens recruitment platform with a sample candidate profile"></a>
+<p>Run recruitment for companies and student groups. Build application forms, connect skills to project evidence, and schedule interviews.</p>
+<p><strong><a href="https://github.com/itsSyahid/TalentLens#readme">View project →</a></strong> · <a href="https://github.com/itsSyahid/TalentLens/tree/main/docs">Screenshots &amp; docs</a></p>
+</td>
+</tr>
 </table>
 
 ## Everyday tools
